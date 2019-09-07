@@ -25,7 +25,7 @@
 *  MOBILE WAGON LOADER 
 *  ROBOTIC AGV 
 
-# MARINE LOADING ARM 
+# 1] MARINE LOADING ARM 
 
 * A marine loading arm, also known as a mechanical loading arm, loading arm, or MLA is a mechanical arm consisting of articulated steel pipes that connect a tankship such as an oil tanker or chemical tanker to a cargo terminal.
 
@@ -97,7 +97,7 @@ For a berth handling Refinery products which are stored at ambient conditions, i
 |3.|Slewing Drive|It is a gearbox that can safely hold radial and axial loads,as well as transmit a torque for rotating.|https://en.wikipedia.org/wiki/Slewing_drive|
 
 -- -- 
-# WAGON TIPPLER
+# 2] WAGON TIPPLER
 
 * Tippler is used for emptying the loaded wagons by tipping it. Tippler retains wagon from top as well as from side by using clamping devices provided on it. Apart from that track stops, wheel grippers and different type of limit switches are provided as features of wagon tippler.
  
@@ -124,7 +124,7 @@ For a berth handling Refinery products which are stored at ambient conditions, i
 
 ![Wagon Tippler](https://i.ytimg.com/vi/eciq2qRz9oo/maxresdefault.jpg)
 -- -- 
-# MOBILE WAGON LOADER
+# 3] MOBILE WAGON LOADER
 
 * The wagon unloading systems are required in the process plants for unloading material received from the mines / ports by the railway wagons. Two types of wagons are generally used in the Indian Industry viz. BOXN wagons and BOBRN wagons.
 
@@ -157,7 +157,7 @@ For a berth handling Refinery products which are stored at ambient conditions, i
 ![CONVEYOR BELT](https://raymondhandling.com/wp-content/uploads/2015/03/Belt_conveyor.jpg)
 -- -- 
 
-# ROBOTIC AGV
+# 4] ROBOTIC AGV
 * An automated guided vehicle or automatic guided vehicle (AGV) is a portable robot that follows along marked long lines or wires on the floor, or uses radio waves, vision cameras, magnets, or lasers for navigation.
 
 * They are most often used in industrial applications to transport heavy materials around a large industrial building, such as a factory or warehouse. Application of the automatic guided vehicle broadened during the late 20th century. 
@@ -176,6 +176,13 @@ For a berth handling Refinery products which are stored at ambient conditions, i
 A very efficient and maintenance-free way to charge the AGV batteries is wireless power transfer (WPT). Typically the system works as an inductive power transmission system with a sender and receiver coil. The power transmitted can reach up to 300KW. Typical AGV systems range around 3KW of charging power.
 
 ![](https://www.bastiansolutions.com/assets/1/6/OPRA61.jpg)
+
+|S.No|Components|Work|Link|
+|--|--|--|--|
+|1.|Hydraulic System|It provides the necessary lifting power to transfer pallets between destinations in a facility.|https://youtu.be/yGhmOfAbi_U|
+|2.|Load Sensors|There are three photoelectric sensors. Two sensors are designated as "load off-board" sensors and they are responsible for detection of load, or a lack of load at pick or drop location. The "load on-board" sensors communicate to AGV computer that a load is onboard or not.|https://youtu.be/yGhmOfAbi_U|
+|3.|Warning Lights|There are four amber warning lights. A steady, alternating left/right flashing indicates normal operation. An intermittent, alternating left/right flashing pattern indicates that AGV has come to some form of stop. If both sides are flashing simultaneously a system error has occurred.|https://www.myodesie.com/wiki/index/returnEntry/id/3077
+|4.|Contact Obstacle Detectors|The four side sensors are photoelectric sensors that communicate to AGV computer that some contact has been made with obstacle.|https://www.myodesie.com/wiki/index/returnEntry/id/3077 
 
 
 
