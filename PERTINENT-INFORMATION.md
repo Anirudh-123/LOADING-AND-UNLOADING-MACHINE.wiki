@@ -181,8 +181,11 @@ A very efficient and maintenance-free way to charge the AGV batteries is wireles
 |--|--|--|--|
 |1.|Hydraulic System|It provides the necessary lifting power to transfer pallets between destinations in a facility.|https://youtu.be/yGhmOfAbi_U|
 |2.|Load Sensors|There are three photoelectric sensors. Two sensors are designated as "load off-board" sensors and they are responsible for detection of load, or a lack of load at pick or drop location. The "load on-board" sensors communicate to AGV computer that a load is onboard or not.|https://youtu.be/yGhmOfAbi_U|
-|3.|Warning Lights|There are four amber warning lights. A steady, alternating left/right flashing indicates normal operation. An intermittent, alternating left/right flashing pattern indicates that AGV has come to some form of stop. If both sides are flashing simultaneously a system error has occurred.|https://www.myodesie.com/wiki/index/returnEntry/id/3077
-|4.|Contact Obstacle Detectors|The four side sensors are photoelectric sensors that communicate to AGV computer that some contact has been made with obstacle.|https://www.myodesie.com/wiki/index/returnEntry/id/3077 
+|3.|Warning Lights|There are four amber warning lights. A steady, alternating left/right flashing indicates normal operation. An intermittent, alternating left/right flashing pattern indicates that AGV has come to some form of stop. If both sides are flashing simultaneously a system error has occurred.|https://www.myodesie.com/wiki/index/returnEntry/id/3077|
+|4.|Contact Obstacle Detectors|The four side sensors are photoelectric sensors that communicate to AGV computer that some contact has been made with obstacle.|https://www.myodesie.com/wiki/index/returnEntry/id/3077|
+
+![](https://www.tpv.si/en/wp-content/uploads/sites/3/2017/03/tpv-group-agv-solutions-safety.jpg)
+-- -- 
 
 
 
