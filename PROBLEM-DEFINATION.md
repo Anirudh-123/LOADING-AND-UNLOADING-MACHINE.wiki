@@ -59,7 +59,7 @@ Design a labour-saving loading and unloading machine for the required packages. 
 * Machine should not occupy more than 2*5 feet in size.
 
 ##  VERSION 1.2
-Design a loading and unloading machine that will load and unload goods. The machine should be durable enough to carry goods and the transportation time should be minimum. The machine should be cost efficient i.e.., the machine should cost less than 1 lakh. The machine should be Energy efficient and eco friendly in nature. The machine should be easily accessible. The  machine should be delivered within 2-3 weeks.
+Design a loading and unloading machine that will load and unload goods. The machine should be durable enough to carry goods and the transportation time should be minimum. The machine should be cost efficient i.e.., the machine should cost less than 5000 rupees. The machine should be Energy efficient and eco friendly in nature. The machine should be easily accessible. The  machine should be delivered within 3-4 weeks.
 -- --
 
 ##  IDENTIFYING FUNCTIONS
@@ -70,6 +70,6 @@ Design a loading and unloading machine that will load and unload goods. The mach
 
 ##  VERSION 1.3
 Design a labour-saving loading and unloading machine for the required packages. The machine should be Energy efficient and eco friendly in nature. It should compact in size for placing in warehouse. It should contain sensors for automatic working of the machine.The machine should be durable enough to carry goods and the transportation time should be minimum.The machine should load/unload at least 4-5 goods at a time.The machine should have sensors to detect obstacle.
-The machine should have alarm system on overload of the machine. The machine should be Energy efficient and eco friendly in nature. The machine should be easily accessible.The machine should be cost efficient i.e.., the machine should cost less than 1 lakh. The  machine should be delivered within 2-3 weeks.
+The machine should have alarm system on overload of the machine. The machine should be Energy efficient and eco friendly in nature. The machine should be easily accessible.The machine should be cost efficient i.e.., the machine should cost less than 5000 rupees. The  machine should be delivered within 3-4 weeks.
 -- --
 
