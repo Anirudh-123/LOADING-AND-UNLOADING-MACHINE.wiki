@@ -1,1 +1,0 @@
-Welcome to the LOADING-AND-UNLOADING-MACHINE wiki!
