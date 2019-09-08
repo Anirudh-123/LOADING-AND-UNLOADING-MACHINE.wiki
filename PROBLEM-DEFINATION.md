@@ -8,9 +8,9 @@
 |--|--|--|--|--|--|
 |1.|What type of machine do you want ?|A machine which can load/unload goods.|YES|NO|NO|
 |2.|What kinds of goods are loaded/unloaded in your warehouse ?|Crates of automobile parts and tools.|YES|NO|NO
-|3.|How compact should your machine be ?|Length:45 feet, Breadth:45 feet, Height:45 feet|NO|NO|YES|
+|3.|How compact should your machine be ?|2*5 feet|NO|NO|YES|
 |4.|Do you want that machine to be movable or fixed at a place ?|A movable machine is preffered.|YES|NO|NO
-|5.|What should be the cost of the machine ?|It is should be under 1 lakh.|NO|NO|YES|
+|5.|What should be the cost of the machine ?|It is should be under 5000 rupees.|NO|NO|YES|
 |6.|Should machine be installed with backup power supply ?|Of course upto 10-12 hours.|NO|NO|YES|
 |7.|How many goods should machine be capable to load/unload at a time ?|It should be capable to load/unload 4-5 packages.|NO|NO|YES|
 |8.|Any idea about design of your machine ?|A medium sized machine with easy access and safe to use.|YES|NO|NO|
@@ -53,10 +53,10 @@ Design a labour-saving loading and unloading machine for the required packages. 
 -- --
 
 ##  IDENTIFYING CONSTRAINTS
-* Machine should cost under 1 lakh. 
+* Machine should cost under 5000 rupees.
 * Machine should take less time to transport packages.
 * Machine should be delivered in 3-4 weeks.
-
+* Machine should not occupy more than 2*5 feet in size.
 
 ##  VERSION 1.2
 Design a loading and unloading machine that will load and unload goods. The machine should be durable enough to carry goods and the transportation time should be minimum. The machine should be cost efficient i.e.., the machine should cost less than 1 lakh. The machine should be Energy efficient and eco friendly in nature. The machine should be easily accessible. The  machine should be delivered within 2-3 weeks.
