@@ -1,0 +1,9 @@
+### PROBLEM DEFINATION 
+-- -- 
+## ENGINEERS:SHIVANAND GURADDI, ANANDGOUDA, VIDHUSI BHAGAT, ANIRUDH KAGALKAR
+
+## USERS: INDUSTRIES AND FACTORIES
+
+|S.No|Questions|Answers|Objective/Functions/Constraints|
+|--|--|--|--|
+|1.
