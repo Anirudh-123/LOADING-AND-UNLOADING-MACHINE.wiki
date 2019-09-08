@@ -19,4 +19,4 @@
 |11.|Do need your machine to weigh the packages while loading/unloading|Yes, this feature will help a lot|NO|YES|NO|
 |12.|Will some extra storage space be helpful to you ?|Yeah, it would be helpful|YES|NO|NO|
 |13.|Any extra specifications to be added to your machine ?| A sensor to detect the obstacle|NO|YES|NO|
-|14.|
+|14.|When do you want your machine to be deliverd ?|It has to done within a month|NO|NO|YES|
