@@ -1,5 +1,5 @@
- ### PROBLEM DEFINATION 
--- -- 
+  #  PROBLEM DEFINATION 
+-- --
 ## ENGINEERS:SHIVANAND GURADDI, ANANDGOUDA, VIDHUSI BHAGAT, ANIRUDH KAGALKAR
 
 ## USERS: INDUSTRIES AND FACTORIES
@@ -28,15 +28,15 @@
 |--|--|
 |1.|Machine used to load/unload should be compact.|
 |2.|Loading/Unloading machines should have powerful performance.|
-|3.|Loading/Unloading must be easily accessible.|
+|3.|Loading/Unloading machines should be user friendly.|
 |4.|Loading/Unloading machines must be energy efficient.|
 -- -- 
 
 ## 1.2 PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVE 
-|Goal|Labour-Saving|Easy Access|Energy Efficient|Compact|Score|
+|Goal|Labour-Saving|User friendly|Energy Efficient|Compact|Score|
 |--|--|--|--|--|--|
 |Labour-Saving|***|1|1|1|3|
-|Easy Access|0|***|0|0|0|0|
+|User friendly|0|***|0|0|0|0|
 |Energy Efficient|1|0|***|1|2|
 |Compactness|1|0|0|***|1|
 -- -- 
