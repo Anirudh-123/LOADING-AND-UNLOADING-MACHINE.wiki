@@ -33,7 +33,7 @@
 -- -- 
 
 ## 1.2 PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVE 
-|Goal|Labour-Saving|User friendly|Energy Efficient|Compact|Score|
+|Goal|Labour-Saving|User friendly|Energy Efficient|Compactness|Score|
 |--|--|--|--|--|--|
 |Labour-Saving|***|1|1|1|3|
 |User friendly|0|***|0|0|0|0|
