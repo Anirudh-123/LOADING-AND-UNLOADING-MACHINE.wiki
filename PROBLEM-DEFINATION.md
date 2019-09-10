@@ -1,7 +1,6 @@
   #  PROBLEM DEFINATION 
 -- --
-## ENGINEERS: SHIVANAND GURADDI, ANANDGOUDA, VIDHUSI BHAGAT, ANIRUDH KAGALKAR
-
+## ENGINEERS:ANIRUDH KAGALKAR, ANANDGOUDA, SHIVANAND GURADDI, VIDHUSI BHAGAT, 
 ## USERS: INDUSTRIES AND FACTORIES
 
 |S.No|Questions|Answers|Objective|Functions|Constraints|
@@ -13,7 +12,7 @@
 |5.|What should be the cost of the machine ?|It is should be under 5000 rupees.|NO|NO|YES|
 |6.|How many goods should machine be capable to load at a time ?|It should be capable to load 1 box of matchsticks.|NO|NO|YES|
 |7.|Any idea about design of your machine ?|A medium sized machine with easy access and safe to use.|YES|NO|NO|
-|8.|Do you want machine to be automated or semi-automate ?|It should be semi-automatic|
+|8.|Do you want machine to be automated or semi-automate ?|It should be semi-automatic|NO|NO|YES|
 |9.|When do you want your machine to be deliverd ?|Machine should be delivered in two months.|NO|NO|YES|
 |10.|What is the preferred weight of the machine ?|The machine should be light in weight around five-six kilograms.|
 |11.|Any other features to be added to your machine?|The boxes of matchsticks should be handed safely and correctly by the machine|
