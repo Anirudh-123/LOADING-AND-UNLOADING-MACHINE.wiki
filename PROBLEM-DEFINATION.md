@@ -7,19 +7,16 @@
 |S.No|Questions|Answers|Objective|Functions|Constraints|
 |--|--|--|--|--|--|
 |1.|What type of machine do you want ?|A machine which can load/unload goods.|YES|NO|NO|
-|2.|What kinds of goods are loaded/unloaded in your warehouse ?|Crates of automobile parts and tools.|YES|NO|NO
+|2.|What kinds of goods are loaded/unloaded in your warehouse ?|Boxes of matchsticks.|YES|NO|NO
 |3.|How compact should your machine be ?|2*5 feet|NO|NO|YES|
 |4.|Do you want that machine to be movable or fixed at a place ?|A movable machine is preffered.|YES|NO|NO
 |5.|What should be the cost of the machine ?|It is should be under 5000 rupees.|NO|NO|YES|
-|6.|Should machine be installed with backup power supply ?|Of course upto 10-12 hours.|NO|NO|YES|
-|7.|How many goods should machine be capable to load/unload at a time ?|It should be capable to load/unload 4-5 packages.|NO|NO|YES|
+|7.|How many goods should machine be capable to load/unload at a time ?|It should be capable to load/unload 1 box of matchsticks.|NO|NO|YES|
 |8.|Any idea about design of your machine ?|A medium sized machine with easy access and safe to use.|YES|NO|NO|
-|9.|How do you want your machine to load/unload packages ?|The sensors in machine should help to load/unload package.|NO|NO|YES|
+|9.|Do you want machine to be automated or semi-automate ?|It should be semi-automatic|
 |10.|Do you need any extra indicators ?|Yes, for extra load on machine and low battery level of machine.|NO|YES|NO|
-|11.|Do need your machine to weigh the packages while loading/unloading ?|Yes, this feature will help a lot|NO|YES|NO|
-|12.|Will some extra storage space be helpful to you ?|Yeah, it would be helpful.|YES|NO|NO|
-|13.|Any extra specifications to be added to your machine ?| A sensor to detect the obstacle.|NO|YES|NO|
-|14.|When do you want your machine to be deliverd ?|It has to done within a month.|NO|NO|YES|
+|13.|Any extra specifications to be added to your machine ?| A sensor to detect when it encounters obstacle.|NO|YES|NO|
+|14.|When do you want your machine to be deliverd ?|Machine should be delivered in two months.|NO|NO|YES|
  -- --
 
 ## 1.1 CLIENT'S OBJECTIVE 
@@ -27,7 +24,7 @@
 |S.NO|OBJECTIVES|
 |--|--|
 |1.|Machine used to load/unload should be compact.|
-|2.|Loading/Unloading machines should have powerful performance.|
+|2.|Loading/Unloading machines should be cost efficient|
 |3.|Loading/Unloading machines should be user friendly.|
 |4.|Loading/Unloading machines must be energy efficient.|
 -- -- 
