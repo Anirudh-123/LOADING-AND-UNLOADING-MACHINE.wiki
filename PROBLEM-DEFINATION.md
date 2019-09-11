@@ -7,7 +7,7 @@
 |--|--|--|--|--|--|
 |1.|What type of machine do you want ?|A machine which can load goods.|YES|NO|NO|
 |2.|What kinds of goods are loaded in your warehouse ?|Boxes of matchsticks.|YES|NO|NO
-|3.|How compact should your machine be ?|2*5 feet|NO|NO|YES|
+|3.|How compact should your machine be ?|Less than 1*1 feet |NO|NO|YES|
 |4.|Do you want that machine to be movable or fixed at a place ?|The machine should be mobile.|NO|NO|YES|
 |5.|What should be the cost of the machine ?|It is should be under 5000 rupees.|NO|NO|YES|
 |6.|How many goods should machine be capable to load at a time ?|It should be capable to load 1 box of matchsticks.|NO|NO|YES|
