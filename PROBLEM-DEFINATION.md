@@ -72,13 +72,10 @@ Design a labour-saving loading and unloading machine for the required packages. 
 1.https://www.whatispiping.com/an-article-on-marine-loading-arm
 2.http://www.mechanicalengineeringsite.com/marine-loading-arm-types/
 3.https://en.wikipedia.org/wiki/Slewing_drive
-                       
 4.https://info.heylpatterson.com/blog/bid/104157/Rota-Side-Wagon-Tipplers-Handle-Bulk-Materials-for-the-Indian-Market
 5.https://youtu.be/eciq2qRz9oo
-                      
 6.https://www.tce.co.in/Wagon%20Loading%20And%20Unloading%20System.pdf
 7.https://en.wikipedia.org/wiki/Conveyor_belt
-                       
 8.https://www.myodesie.com/wiki/index/returnEntry/id/3077
 9.https://youtu.be/yGhmOfAbi_U
                 
