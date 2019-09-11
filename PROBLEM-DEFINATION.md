@@ -51,7 +51,7 @@ Design a labour-saving loading and unloading machine for the required packages. 
 * Machine should take less than three-four minute time to transport boxes of matchsticks.
 * Machine should be semi-automatic.
 * Machine should not occupy more than 2*5 feet in size.
-* Maintaining 
+* Speed of the machine.
 
 ##  VERSION 1.2
 Design a loading and unloading machine that will load and unload goods. The machine should be durable enough to carry goods and the transportation time should be minimum. The machine should be cost efficient i.e.., the machine should cost less than 5000 rupees. The machine should be Energy efficient and eco friendly in nature. The machine should be easily accessible. 
