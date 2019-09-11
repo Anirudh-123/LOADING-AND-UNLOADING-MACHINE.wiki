@@ -14,8 +14,8 @@
 |7.|Any idea about design of your machine ?|A medium sized machine with easy access and safe to use.|YES|NO|NO|
 |8.|Do you want machine to be automated or semi-automate ?|It should be semi-automatic|NO|NO|YES|
 |9.|When do you want your machine to be deliverd ?|Machine should be delivered in two months.|NO|NO|YES|
-|10.|What is the preferred weight of the machine ?|The machine should be light in weight around five-six kilograms.|
-|11.|Any other features to be added to your machine?|The boxes of matchsticks should be handed safely and correctly by the machine|
+|10.|What is the preferred weight of the machine ?|The machine should be light in weight around five-six kilograms.|NO|NO|YES|
+|11.|Any other features to be added to your machine?|The boxes of matchsticks should be handed safely and correctly by the machine|NO|NO|YES|
 
  -- --
 
@@ -23,9 +23,9 @@
       ` step 1: prepare a list of design's objective `
 |S.NO|OBJECTIVES|
 |--|--|
-|1.|Machine used to load/unload should be compact.|
-|2.|Loading/Unloading machines should be cost efficient|
-|3.|Loading/Unloading machines should be user friendly.|
+|1.|Machine used to load should be compact.|
+|2.|Loading  machines should be cost efficient|
+|3.|Loading machines should be user friendly.|
 -- -- 
 
 ## 1.2 PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVE 
@@ -57,7 +57,7 @@ Design a loading and unloading machine that will load and unload goods. The mach
 -- --
 
 ##  IDENTIFYING FUNCTIONS
-* The machine should load/unload a box of matchstick at a time.
+* The machine should load a box of matchstick at a time.
 * The machine should have sensors to detect the box to be loaded.
 * The machine should have alarm system on overload of machine.
 * The machine should be able to carry load safely.
