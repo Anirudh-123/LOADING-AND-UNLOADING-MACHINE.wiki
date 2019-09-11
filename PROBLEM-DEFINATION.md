@@ -5,14 +5,14 @@
 
 |S.No|Questions|Answers|Objective|Functions|Constraints|
 |--|--|--|--|--|--|
-|1.|What type of machine do you want ?|A machine which can load goods.|YES|NO|NO|
-|2.|What kinds of goods are loaded in your warehouse ?|Boxes of matchsticks.|YES|NO|NO
+|1.|What type of machine do you want ?|A machine which can load and unload goods.|YES|NO|NO|
+|2.|What kinds of goods are loaded and unloaded in your warehouse ?|Boxes of matchsticks.|YES|NO|NO
 |3.|How compact should your machine be ?|Less than 1*1 feet |NO|NO|YES|
-|4.|Do you want that machine to be movable or fixed at a place ?|The machine should be mobile.|NO|NO|YES|
+|4.|Do you want that machine to be mobile or fixed at a place ?|The machine should be mobile.|NO|NO|YES|
 |5.|What should be the cost of the machine ?|It is should be under 5000 rupees.|NO|NO|YES|
 |6.|How many goods should machine be capable to load at a time ?|It should be capable to load 1 box of matchsticks at a time.|NO|NO|YES|
 |7.|Any idea about design of your machine ?|A medium sized machine with easy access and safe to use.|YES|NO|NO|
-|8.|Do you want machine to be automated or semi-automate ?|It should be semi-automatic|NO|NO|YES|
+|8.|Do you want machine to be automated or semi-automate ?|It should be automatic|NO|NO|YES|
 |9.|When do you want your machine to be deliverd ?|Machine should be delivered in two months.|NO|NO|YES|
 |10.|What is the preferred weight of the machine ?|The machine should be light in weight around five-six kilograms.|NO|NO|YES|
 |11.|Any other features to be added to your machine?|The boxes of matchsticks should be handed safely and correctly by the machine|NO|NO|YES|
@@ -24,7 +24,7 @@
 |S.NO|OBJECTIVES|
 |--|--|
 |1.|Machine used to load should be compact.|
-|2.|Loading machines should be cost efficient|
+|2.|Loading machines should be automatic.|
 |3.|Loading machines should be user friendly.|
 
 -- -- 
@@ -49,9 +49,7 @@ Design a labour-saving loading and unloading machine for the required packages. 
 ##  IDENTIFYING CONSTRAINTS
 * Machine should cost under 5000 rupees.
 * Machine should take less than three-four minute time to transport boxes of matchsticks.
-* Machine should be semi-automatic.
 * Machine should occupy less than 1*1 feet in size.
-* Speed of the machine.
 
 ##  VERSION 1.2
 Design a loading and unloading machine that will load and unload goods. The machine should be durable enough to carry goods and the transportation time should be minimum. The machine should be cost efficient i.e.., the machine should cost less than 5000 rupees. The machine should be Energy efficient and eco friendly in nature. The machine should be easily accessible. 
@@ -60,8 +58,8 @@ Design a loading and unloading machine that will load and unload goods. The mach
 ##  IDENTIFYING FUNCTIONS
 * The machine should load a box of matchstick at a time.
 * The machine should have sensors to detect the box to be loaded.
-* The machine should have alarm system on overload of machine.
-* The machine should be able to carry load safely.
+* The machine should unload box at desired location.
+* The machine should be stable and freely movable.
 
 
 ##  VERSION 1.3
