@@ -24,10 +24,10 @@
 |S.NO|OBJECTIVES|
 |--|--|
 |1.|Machine used to load should be compact.|
-|2.|Loading  machines should be cost efficient|
+|2.|Loading machines should be cost efficient|
 |3.|Loading machines should be user friendly.|
--- -- 
 
+-- -- 
 ## 1.2 PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVE 
 |Goal|Labour-Saving|Userfriendly|Compactness|Score|
 |--|--|--|--|--|
@@ -51,6 +51,7 @@ Design a labour-saving loading and unloading machine for the required packages. 
 * Machine should take less than three-four minute time to transport boxes of matchsticks.
 * Machine should be semi-automatic.
 * Machine should not occupy more than 2*5 feet in size.
+* Maintaining 
 
 ##  VERSION 1.2
 Design a loading and unloading machine that will load and unload goods. The machine should be durable enough to carry goods and the transportation time should be minimum. The machine should be cost efficient i.e.., the machine should cost less than 5000 rupees. The machine should be Energy efficient and eco friendly in nature. The machine should be easily accessible. 
@@ -67,19 +68,19 @@ Design a loading and unloading machine that will load and unload goods. The mach
 Design a labour-saving loading and unloading machine for the required packages. The machine should be Energy efficient and eco friendly in nature. It should compact in size for placing in warehouse. It should contain sensors for automatic working of the machine.The machine should be durable enough to carry goods and the transportation time should be minimum. The machine should load at least a box of matchsticks at a time. The machine should be easily accessible. The machine should be cost efficient i.e.., the machine should cost less than 5000 rupees. 
 -- --
 ## REFERENCES
-                       MARINE LOADING ARM
+                       
 1.https://www.whatispiping.com/an-article-on-marine-loading-arm
 2.http://www.mechanicalengineeringsite.com/marine-loading-arm-types/
 3.https://en.wikipedia.org/wiki/Slewing_drive
-                       WAGON TIPPLER
-1.https://info.heylpatterson.com/blog/bid/104157/Rota-Side-Wagon-Tipplers-Handle-Bulk-Materials-for-the-Indian-Market
-2.https://youtu.be/eciq2qRz9oo
-                      MOBILE WAGON LOADDER
-1.https://www.tce.co.in/Wagon%20Loading%20And%20Unloading%20System.pdf
-2.https://en.wikipedia.org/wiki/Conveyor_belt
-                       ROBOTIC AGV
-1.https://www.myodesie.com/wiki/index/returnEntry/id/3077
-2.https://youtu.be/yGhmOfAbi_U
+                       
+4.https://info.heylpatterson.com/blog/bid/104157/Rota-Side-Wagon-Tipplers-Handle-Bulk-Materials-for-the-Indian-Market
+5.https://youtu.be/eciq2qRz9oo
+                      
+6.https://www.tce.co.in/Wagon%20Loading%20And%20Unloading%20System.pdf
+7.https://en.wikipedia.org/wiki/Conveyor_belt
+                       
+8.https://www.myodesie.com/wiki/index/returnEntry/id/3077
+9.https://youtu.be/yGhmOfAbi_U
                 
    
                      
