@@ -67,17 +67,7 @@ Design a loading and unloading machine that will load and unload goods. The mach
 ##  VERSION 1.3
 Design a labour-saving loading and unloading machine for the required packages. The machine should be Energy efficient and eco friendly in nature. It should compact in size for placing in warehouse. It should contain sensors for automatic working of the machine.The machine should be durable enough to carry goods and the transportation time should be minimum. The machine should load at least a box of matchsticks at a time. The machine should be easily accessible. The machine should be cost efficient i.e.., the machine should cost less than 5000 rupees. 
 -- --
-## REFERENCES
-                       
-1.https://www.whatispiping.com/an-article-on-marine-loading-arm
-2.http://www.mechanicalengineeringsite.com/marine-loading-arm-types/
-3.https://en.wikipedia.org/wiki/Slewing_drive
-4.https://info.heylpatterson.com/blog/bid/104157/Rota-Side-Wagon-Tipplers-Handle-Bulk-Materials-for-the-Indian-Market
-5.https://youtu.be/eciq2qRz9oo
-6.https://www.tce.co.in/Wagon%20Loading%20And%20Unloading%20System.pdf
-7.https://en.wikipedia.org/wiki/Conveyor_belt
-8.https://www.myodesie.com/wiki/index/returnEntry/id/3077
-9.https://youtu.be/yGhmOfAbi_U
+
                 
    
                      
