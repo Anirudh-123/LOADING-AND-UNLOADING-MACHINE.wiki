@@ -186,6 +186,17 @@ A very efficient and maintenance-free way to charge the AGV batteries is wireles
 
 ![](https://www.tpv.si/en/wp-content/uploads/sites/3/2017/03/tpv-group-agv-solutions-safety.jpg)
 -- -- 
+## REFERENCES
+                       
+1.https://www.whatispiping.com/an-article-on-marine-loading-arm
+2.http://www.mechanicalengineeringsite.com/marine-loading-arm-types/
+3.https://en.wikipedia.org/wiki/Slewing_drive
+4.https://info.heylpatterson.com/blog/bid/104157/Rota-Side-Wagon-Tipplers-Handle-Bulk-Materials-for-the-Indian-Market
+5.https://youtu.be/eciq2qRz9oo
+6.https://www.tce.co.in/Wagon%20Loading%20And%20Unloading%20System.pdf
+7.https://en.wikipedia.org/wiki/Conveyor_belt
+8.https://www.myodesie.com/wiki/index/returnEntry/id/3077
+9.https://youtu.be/yGhmOfAbi_U
 
 
 
