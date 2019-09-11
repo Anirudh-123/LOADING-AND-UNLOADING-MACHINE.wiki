@@ -10,7 +10,7 @@
 |3.|How compact should your machine be ?|Less than 1*1 feet |NO|NO|YES|
 |4.|Do you want that machine to be movable or fixed at a place ?|The machine should be mobile.|NO|NO|YES|
 |5.|What should be the cost of the machine ?|It is should be under 5000 rupees.|NO|NO|YES|
-|6.|How many goods should machine be capable to load at a time ?|It should be capable to load 1 box of matchsticks.|NO|NO|YES|
+|6.|How many goods should machine be capable to load at a time ?|It should be capable to load 1 box of matchsticks at a time.|NO|NO|YES|
 |7.|Any idea about design of your machine ?|A medium sized machine with easy access and safe to use.|YES|NO|NO|
 |8.|Do you want machine to be automated or semi-automate ?|It should be semi-automatic|NO|NO|YES|
 |9.|When do you want your machine to be deliverd ?|Machine should be delivered in two months.|NO|NO|YES|
