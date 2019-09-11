@@ -32,8 +32,8 @@
 |Goal|Labour-Saving|Userfriendly|Compactness|Score|
 |--|--|--|--|--|
 |Labour-Saving|***|1|1|2|
-|User friendly|0|***|0|0|0|
-|Compactness|1|0|0|***|1|
+|User friendly|0|***|0|0|
+|Compactness|0|1|***|1|
 -- -- 
 
 ## Rank the objectives in decreasing order of value of importance and the list is as follows:
