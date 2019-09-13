@@ -57,7 +57,7 @@ Design a loading and unloading machine that will load and unload goods. The mach
 
 ##  IDENTIFYING FUNCTIONS
 * The machine should load a box of matchstick at a time.
-* The machine should have sensors to detect the box to be loaded.
+* The machine should have sensors to detect the vehicle to be loaded.
 * The machine should unload box at desired location.
 * The machine should be stable and freely movable.
 
