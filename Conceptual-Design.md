@@ -1,3 +1,4 @@
+# Problem defination:
 Design a labour-saving loading and unloading machine for the required packages. The machine should be Energy efficient and eco friendly in nature. It should compact in size for placing in warehouse. It should contain sensors for automatic working of the machine.The machine should be durable enough to carry goods and the transportation time should be minimum. The machine should load at least a box of matchsticks at a time. The machine should be easily accessible. The machine should cost less than 5000 rupees.
 
 ***
@@ -8,10 +9,10 @@ Design a labour-saving loading and unloading machine for the required packages. 
  |--|--|
  |1.ENERGY:Electricity|1.ENERGY:Mechanical|
  |2.MATERIAL:No material input|2.MATERIAL:No material output|
- |3.DATA:Direction given to machine|3.DATA|
+ |3.DATA:Direction given to machine|3.DATA: No data output|
  
 ***
-Task 2.3.3: Morphological Chart 
+# Task 2.3.3: Morphological Chart 
 
 |Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |--|--|--|--|--|
