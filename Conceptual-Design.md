@@ -16,10 +16,10 @@ Design a labour-saving loading and unloading machine for the required packages. 
 
 |Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |--|--|--|--|--|
-|1.Movement|Wheels|Track chain|Omni wheels|Hydraulic lift|
+|1.Movement|Wheels|Track chain|Omni wheels|
 |2.Indication|Buzzer/Sound|LED Light|Electric Bell|Visual Display|
 |3.Sensor|IR Sensor|Proximity Sensor|Touch Sensor|Pressure Sensor|
-|4.Lifting|Robotic Arm|Automatic Controlled Cranes|Conveyor Belt|
+|4.Lifting|Robotic Arm|Automatic Controlled Cranes|Conveyor Belt|Hydraulic lift|
 |5.Supporting|Nut and Bolt mechanism|Welding |Glue|
 |6.DC Sources|Lithium ion battery|AA battery|Solar Cell|
 |7.Stabilization|Spring Stabilizer|Anti-roll bar|
