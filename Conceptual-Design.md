@@ -6,3 +6,15 @@
  |2.MATERIAL:No material input|2.MATERIAL:No material output|
  |3.DATA:Direction given to machine|3.DATA|
  
+***
+Task 2.3.3: Morphological Chart 
+
+|Function|Mean 1|Mean 2|Mean 3|Mean 4|
+|--|--|--|--|--|
+|1.Movement|Wheels|Track chain|Omni wheels|
+|2.Indication|Buzzer/Sound|LED Light|Electric Bell|Visual Display|
+|3.Sensor|IR Sensor|Proximity Sensor|
+|4.Lifting|Robotic Arm|Automatic Controlled Cranes|Conveyor Belt|
+|5.Supporting|Nut and Bolt mechanism|Welding |Glue|
+|6.DC Sources|Lithium ion battery|AA battery|Solar Cell|
+|7.Stabilization|Spring Stabilizer|Anti-roll bar|
