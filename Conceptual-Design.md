@@ -1,3 +1,7 @@
+Design a labour-saving loading and unloading machine for the required packages. The machine should be Energy efficient and eco friendly in nature. It should compact in size for placing in warehouse. It should contain sensors for automatic working of the machine.The machine should be durable enough to carry goods and the transportation time should be minimum. The machine should load at least a box of matchsticks at a time. The machine should be easily accessible. The machine should cost less than 5000 rupees.
+
+***
+
 # Task 2.1:Formulation of the problem definition by listing objectives, constraints and functions.
 
  |INPUT|OUTPUT|
