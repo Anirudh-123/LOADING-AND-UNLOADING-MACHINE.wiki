@@ -23,3 +23,4 @@ Design a labour-saving loading and unloading machine for the required packages. 
 |5.Supporting|Nut and Bolt mechanism|Welding |Glue|
 |6.DC Sources|Lithium ion battery|AA battery|Solar Cell|
 |7.Stabilization|Spring Stabilizer|Anti-roll bar|
+
