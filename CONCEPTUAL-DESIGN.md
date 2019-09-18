@@ -16,7 +16,7 @@ Design a labour-saving loading and unloading machine for the required packages. 
 
 |Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |--|--|--|--|--|
-|1.Movement|Wheels|Track chain|Omni wheels|
+|1.Movement|Wheels|Track chain|Omni wheels|Ball bearing|
 |2.Indication|Buzzer/Sound|LED Light|Electric Bell|Visual Display|
 |3.Sensor|IR Sensor|Proximity Sensor|Touch Sensor|Pressure Sensor|
 |4.Lifting|Robotic Arm|Automatic Controlled Cranes|Conveyor Belt|Hydraulic lift|
