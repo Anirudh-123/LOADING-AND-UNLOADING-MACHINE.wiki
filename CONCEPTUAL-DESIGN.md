@@ -14,6 +14,10 @@ Design a labour-saving loading and unloading machine for the required packages. 
 ***
 ![](https://github.com/Anirudh-123/LOADING-AND-UNLOADING-MACHINE/blob/master/IMG-20190919-WA0007.jpg?raw=true)
 ***
+![](https://github.com/Anirudh-123/LOADING-AND-UNLOADING-MACHINE/blob/master/IMG-20190919-WA0008.jpg?raw=true)
+
+***
+
 # Task 2.3.3: Morphological Chart 
 
 |Function|Mean 1|Mean 2|Mean 3|Mean 4|
