@@ -10,10 +10,14 @@ Design a labour-saving loading and unloading machine for the required packages. 
  |1.ENERGY:Electricity|1.ENERGY:Mechanical|
  |2.MATERIAL:No material input|2.MATERIAL:No material output|
  |3.DATA:Direction given to machine|3.DATA: No data output|
- 
+
+
 ***
+## BLACK BOX
 ![](https://github.com/Anirudh-123/LOADING-AND-UNLOADING-MACHINE/blob/master/IMG-20190919-WA0007.jpg?raw=true)
+
 ***
+## FUNCTION TREE
 ![](https://github.com/Anirudh-123/LOADING-AND-UNLOADING-MACHINE/blob/master/IMG-20190919-WA0008.jpg?raw=true)
 
 ***
