@@ -22,9 +22,9 @@
 |Compact|6|+|+|++|DATUM|
 |Energy efficient|7|0|++|0|DATUM|
 |Cost efficient|8|++|++|-|DATUM|
-|+Score|-|+52|+64|+18|0|
-|-Score|-|0|0|-8|0|
-|TOTAL|-|+52|+64|+10|0|
+|+Score| |+52|+64|+18|0|
+|-Score| |0|0|-8|0|
+|TOTAL| |+52|+64|+10|0|
 
 The Best Concept Selected is Design idea 2
 ***
