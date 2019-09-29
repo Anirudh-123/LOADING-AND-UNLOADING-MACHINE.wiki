@@ -29,10 +29,10 @@ Design a labour-saving loading and unloading machine for the required packages. 
 
 |Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |--|--|--|--|--|
-|1.Movement|Wheels|Track chain|Omni wheels|Ball bearing|
-|2.Indication|Buzzer/Sound|LED Light|Electric Bell|Visual Display|
-|3.Sensor|IR Sensor|Proximity Sensor|Touch Sensor|Pressure Sensor|
-|4.Lifting|Robotic Arm|Automatic Controlled Cranes|Conveyor Belt|Hydraulic lift|
+|1.Movement|Wheels![](https://cdn.shopify.com/s/files/1/2123/9263/products/alloy-wheels-rims-tsw-watkins-5-lug-matte-black-face-700_1_f025b685-098a-477b-8cb5-f697ebc5afc5.jpg?v=1556306526)|Track chain![](https://ae01.alicdn.com/kf/HTB1FyKyKXXXXXXGaXXXq6xXFXXXq/DOIT-T300-RC-Metal-Robot-Tank-Car-Chassis-Crawler-for-arduino-Tracked-Caterpillar-Track-Chain-Vehicle.jpg)|Omni wheels![](http://www.wcproducts.net/media/catalog/product/cache/1/image/650x/040ec09b1e35df139433887a97daa66f/2/1/217-2586_6.jpg)| |
+|2.Indication|Buzzer/Sound![](https://potentiallabs.com/cart/image/cache/catalog/buzzer-800x800.jpg)|LED Light![](https://www.pcboard.ca/image/cache/catalog/products/leds/10mm_leds/10mm-color-cycling-led-800x800.jpg)|Electric Bell![](https://image.shutterstock.com/image-vector/blue-school-bell-electric-closeup-260nw-477669676.jpg)|Visual Display![](https://sc02.alicdn.com/kf/HTB1KD_XLpXXXXXuaXXXq6xXFXXXM/PH2-5-16-64-dot-small-led.jpg)|
+|3.Sensor|IR Sensor![](https://5.imimg.com/data5/PH/XF/MY-45321773/ir-sensor-module-for-arduino-2f-rasberry-pi-500x500.jpg)|Proximity Sensor![](https://robu.in/wp-content/uploads/2017/09/1-PC-hot-Switch-font-b-Inductive-b-font-font-b-Proximity-b-font-font-b.jpg)|Touch Sensor![](https://5.imimg.com/data5/EK/SU/MY-39950296/ttp223b-digital-touch-sensor-capacitive-touch-switch-module-500x500.jpg)|Pressure Sensor![](https://robu.in/wp-content/uploads/2016/03/12-28-1.jpg)|
+|4.Lifting|Robotic Arm![](https://www.robotshop.com/media/catalog/product/cache/image/380x380/9df78eab33525d08d6e5fb8d27136e95/m/o/mover6-6dof-robot-arm-5_3.jpg)|Automatic Controlled Cranes![](https://www.jekkousa.com/wp-content/uploads/prodotti/jekko-minicrane-SPX424-480x695.png)|Conveyor Belt![](https://www.seeedstudio.site/media/catalog/product/cache/9d0ce51a71ce6a79dfa2a98d65a0f0bd/h/t/httpsstatics3.seeedstudio.comseeedfile2017-06bazaar493639_4.jpg)|Hydraulic lift![](https://image.made-in-china.com/43f34j00NODEBsudSCcI/Four-Wheels-Mobile-Scissor-Hydraulic-Lift-Platform-for-Sales.jpg)|
 |5.Supporting|Nut and Bolt mechanism|Welding |Glue|
 |6.DC Sources|Lithium ion battery|AA battery|Solar Cell|
 |7.Stabilization|Spring Stabilizer|Anti-roll bar|
