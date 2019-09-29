@@ -22,7 +22,7 @@ Design a labour-saving loading and unloading machine for the required packages. 
 
 ***
 ## GLASS BOX
-
+![](https://github.com/Anirudh-123/LOADING-AND-UNLOADING-MACHINE/blob/master/Screenshot_2019-09-29-20-18-21-272_com.android.chrome.png?raw=true)
 ***
 
 # Task 2.3.3: Morphological Chart 
