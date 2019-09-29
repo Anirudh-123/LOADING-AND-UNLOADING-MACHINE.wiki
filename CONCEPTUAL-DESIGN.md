@@ -38,3 +38,4 @@ Design a labour-saving loading and unloading machine for the required packages. 
 # DESIGN 1
 ![](https://github.com/Anirudh-123/LOADING-AND-UNLOADING-MACHINE/blob/master/IMG_20190919_000707.jpg?raw=true)
 # DESIGN 2
+![](https://github.com/Anirudh-123/LOADING-AND-UNLOADING-MACHINE/blob/master/IMG-20190926-WA0034.jpg?raw=true)
