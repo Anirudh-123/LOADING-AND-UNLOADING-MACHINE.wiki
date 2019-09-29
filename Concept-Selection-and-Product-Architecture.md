@@ -27,3 +27,29 @@
 |TOTAL|-|+52|+64|+10|0|
 
 The Best Concept Selected is Design idea 2
+***
+## Justifications:
+|Design idea number |Objectives |Score given |Justification |
+|--|--|--|--|
+|1 |Easy to use |++|
+|   |Safety |+|
+|   |Compact |+|
+|   |Energy effficient |0|
+|   |Cost efficient |++|
+|2 |Easy to use |++|
+|   |Safety |++|
+|   |Compact |+|
+|   |Energy efficient |++|
+|   |Cost efficient|++|
+|3  |Easy to use |+|
+|   |Safety |0|
+|   |Compact |++|
+|   |Energy efficient |0|
+|   |Cost efficient |-|
+|4  |EAsy to use |0|
+|   |Safety |0|
+|   |Compact |0|
+|   |Energy efficient |0|
+|   |Cost efficient |0|
+
+***
