@@ -18,7 +18,10 @@ Design a labour-saving loading and unloading machine for the required packages. 
 
 ***
 ## FUNCTION TREE
-![](https://github.com/Anirudh-123/LOADING-AND-UNLOADING-MACHINE/blob/master/IMG-20190919-WA0008.jpg?raw=true)
+![](https://github.com/Anirudh-123/LOADING-AND-UNLOADING-MACHINE/blob/master/4%20(2).png?raw=true)
+
+***
+## GLASS BOX
 
 ***
 
