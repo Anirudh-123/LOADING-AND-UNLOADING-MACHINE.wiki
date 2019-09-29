@@ -34,3 +34,7 @@ Design a labour-saving loading and unloading machine for the required packages. 
 |6.DC Sources|Lithium ion battery|AA battery|Solar Cell|
 |7.Stabilization|Spring Stabilizer|Anti-roll bar|
 
+***
+# DESIGN 1
+![](https://github.com/Anirudh-123/LOADING-AND-UNLOADING-MACHINE/blob/master/IMG_20190919_000707.jpg?raw=true)
+# DESIGN 2
