@@ -70,3 +70,5 @@ The Best Concept Selected is Design idea 2
 
 ***
 ## Component Hierarchy:
+![](https://github.com/Anirudh-123/LOADING-AND-UNLOADING-MACHINE/blob/master/Untitled.png?raw=true)
+***
