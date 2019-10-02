@@ -12,45 +12,45 @@
 |Safety|8|
 |Compact|6|
 |Energy efficient|7|
-|Cost efficicient|8|
+|Cost efficient|8|
 ***
 ## PUGH Chart
 |Objectives |Weightage |Design idea 1 |Design idea 2 |Design idea 3 |Design idea 4 |
 |--|--|--|--|--|--|
-|Easy to use |6|++|++|+|DATUM|
-|Safety|8|+|++|0|DATUM|
-|Compact|6|+|+|++|DATUM|
-|Energy efficient|7|0|++|0|DATUM|
-|Cost efficient|8|++|++|-|DATUM|
-|+Score| |+52|+64|+18|0|
-|-Score| |0|0|-8|0|
-|TOTAL| |+52|+64|+10|0|
+|Easy to use |6|++|++|++|DATUM|
+|Safety|8|+|+|0|DATUM|
+|Compact|6|-|++|+|DATUM|
+|Energy efficient|7|-|+|+|DATUM|
+|Cost efficient|8|+|+|+|DATUM|
+|+Score| |+28|+47|+32|0|
+|-Score| |-13|0|0|0|
+|TOTAL| |+15|+47|+32|0|
 
 The Best Concept Selected is Design idea 2
 ***
 ## Justifications:
 |Design idea number |Objectives |Score given |Justification |
 |--|--|--|--|
-| 1|Easy to use |++|
-|  |Safety |+|
-|  |Compact |+|
-|  |Energy effficient |0|
-|  |Cost efficient |++|
-| 2|Easy to use |++|
-|  |Safety |++|
-|  |Compact |+|
-|  |Energy efficient |++|
-|  |Cost efficient|++|
-| 3|Easy to use |+|
-|  |Safety |0|
-|  |Compact |++|
-|  |Energy efficient |0|
-|  |Cost efficient |-|
-| 4|EAsy to use |0|
-|  |Safety |0|
-|  |Compact |0|
-|  |Energy efficient |0|
-|  |Cost efficient |0|
+| 1|Easy to use |++|Automated loading and unloading|
+|  |Safety |+|Use of fork lift which does not damage the product|
+|  |Compact |-|Size is not compact|
+|  |Energy efficient |0|Fork lift use more energy compared to robotic arm|
+|  |Cost efficient |+|No use of costly parts|
+| 2|Easy to use |++|Can store goods and work easily|
+|  |Safety |+|Robot has obstacle detection|
+|  |Compact |++|Very compact compared to design 4|
+|  |Energy efficient |+|Use of li-ion battery and stepper motors|
+|  |Cost efficient|+|Use of only robotic arm|
+| 3|Easy to use |++|Can move goods very easily|
+|  |Safety |+|Robot has obstacle detection|
+|  |Compact |+|Compact compared to design 4|
+|  |Energy efficient |+|Use of li-ion battery and stepper motors|
+|  |Cost efficient |+|Use of only robotic arm|
+| 4|Easy to use |0|DATUM|
+|  |Safety |0|DATUM|
+|  |Compact |0|DATUM|
+|  |Energy efficient |0|DATUM|
+|  |Cost efficient |0|DATUM|
 
 ***
 ## 
