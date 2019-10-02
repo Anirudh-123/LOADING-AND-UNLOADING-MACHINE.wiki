@@ -72,3 +72,35 @@ The Best Concept Selected is Design idea 2
 ## Component Hierarchy:
 ![](https://github.com/Anirudh-123/LOADING-AND-UNLOADING-MACHINE/blob/master/Untitled.png?raw=true)
 ***
+## System Interaction details table: 
+### 1. Input system:
+|Input|Sub-system 2|Sub-system 3|Sub-system 4|
+|--|--|--|--|
+|Material|
+|Data|
+|Energy|
+|Spatial arrangement|
+
+### 2. Loading system:
+|Input|Sub-system 1|Sub-system 3|Sub-system 4|
+|--|--|--|--|
+|Material|
+|Data|
+|Energy|
+|Spatial arrangement|
+
+### 3. Unloading system:
+|Input|Sub-system 1|Sub-system 2|Sub-system 4|
+|--|--|--|--|
+|Material|
+|Data|
+|Energy|
+|Spatial arrangement|
+
+### 4. Acknowledgement:
+|Input|Sub-system 1|Sub-system 2|Sub-system 3|
+|--|--|--|--|
+|Material|
+|Data|
+|Energy|
+|spatial arrengement|
