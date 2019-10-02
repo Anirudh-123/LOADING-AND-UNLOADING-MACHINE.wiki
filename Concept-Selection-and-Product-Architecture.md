@@ -29,23 +29,32 @@
 The Best Concept Selected is Design idea 2
 ***
 ## Justifications:
-|Design idea number |Objectives |Score given |Justification |
+|Design idea number|Objectives|Score given|Justification|
 |--|--|--|--|
 | 1|Easy to use |++|Automated loading and unloading|
 |  |Safety |+|Use of fork lift which does not damage the product|
 |  |Compact |-|Size is not compact|
 |  |Energy efficient |0|Fork lift use more energy compared to robotic arm|
 |  |Cost efficient |+|No use of costly parts|
+
+|Design idea number|Objectives|Score given|Justification|
+|--|--|--|--|
 | 2|Easy to use |++|Can store goods and work easily|
 |  |Safety |+|Robot has obstacle detection|
 |  |Compact |++|Very compact compared to design 4|
 |  |Energy efficient |+|Use of li-ion battery and stepper motors|
 |  |Cost efficient|+|Use of only robotic arm|
+
+|Design idea number|Objectives|Score given|Justification|
+|--|--|--|--|
 | 3|Easy to use |++|Can move goods very easily|
 |  |Safety |+|Robot has obstacle detection|
 |  |Compact |+|Compact compared to design 4|
 |  |Energy efficient |+|Use of li-ion battery and stepper motors|
-|  |Cost efficient |+|Use of only robotic arm|
+|  |Cost efficient |+|Use of only robotic arm| 
+
+|Design idea number|Objectives|Score given|Justification|
+|--|--|--|--|
 | 4|Easy to use |0|DATUM|
 |  |Safety |0|DATUM|
 |  |Compact |0|DATUM|
@@ -53,4 +62,11 @@ The Best Concept Selected is Design idea 2
 |  |Cost efficient |0|DATUM|
 
 ***
-## 
+## Identified list of sub-systems:
+1. Input unit.
+2. Loading unit.
+3. Unloading unit.
+4. Acknowledgement.
+
+***
+## Component Hierarchy:
