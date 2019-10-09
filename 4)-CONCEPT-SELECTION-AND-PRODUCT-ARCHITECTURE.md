@@ -82,7 +82,7 @@
 |Material|1|0|0|
 |Data|1|1|0|
 |Energy|0|0|0|
-|Spatial arrangement|
+
 
 ### 2. Loading system:
 |Input|Sub-system 1|Sub-system 3|Sub-system 4|
@@ -90,7 +90,7 @@
 |Material|0|0|0|
 |Data|0|1|0|
 |Energy|0|0|0|
-|Spatial arrangement|
+
 
 ### 3. Unloading system:
 |Input|Sub-system 1|Sub-system 2|Sub-system 4|
@@ -98,7 +98,7 @@
 |Material|0|0|0|
 |Data|0|0|1|
 |Energy|0|0|0|
-|Spatial arrangement|
+
 
 ### 4. Acknowledgement:
 |Input|Sub-system 1|Sub-system 2|Sub-system 3|
@@ -106,4 +106,3 @@
 |Material|
 |Data|
 |Energy|
-|spatial arrengement|
