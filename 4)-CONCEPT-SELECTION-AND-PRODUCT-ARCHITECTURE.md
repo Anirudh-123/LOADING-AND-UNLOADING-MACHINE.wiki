@@ -64,6 +64,7 @@
 ***
 ## clustering of functions and sub functions into sub system in glass box
 ![](https://github.com/Anirudh-123/LOADING-AND-UNLOADING-MACHINE/blob/master/Untitled.png?raw=true) 
+
 ## Identified list of sub-systems:
 1. Input unit.
 2. Loading unit.
@@ -72,7 +73,7 @@
 
 ***
 ## Component Hierarchy:
-![](https://github.com/Anirudh-123/LOADING-AND-UNLOADING-MACHINE/blob/master/Untitled.png?raw=true)
+
 ***
 ## System Interaction details table: 
 ### 1. Input system:
