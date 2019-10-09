@@ -73,7 +73,7 @@
 
 ***
 ## Component Hierarchy:
-
+![](https://github.com/Anirudh-123/LOADING-AND-UNLOADING-MACHINE/blob/master/Screenshot%20(12).png?raw=true)
 ***
 ## System Interaction details table: 
 ### 1. Input system:
