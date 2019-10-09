@@ -103,6 +103,6 @@
 ### 4. Acknowledgement:
 |Input|Sub-system 1|Sub-system 2|Sub-system 3|
 |--|--|--|--|
-|Material|
-|Data|
-|Energy|
+|Material|0|0|0|
+|Data|0|1|1|
+|Energy|0|0|0|
