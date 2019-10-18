@@ -18,5 +18,7 @@
 |6.|BLUETOOTH MODEL|-|-|1|-|
 --
 ## FLOWCHART
+![](https://github.com/Anirudh-123/LOADING-AND-UNLOADING-MACHINE/blob/master/Screenshot%20(26).png)
+## CIRCUIT DIAGRAM
 
 
