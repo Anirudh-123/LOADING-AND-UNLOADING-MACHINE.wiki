@@ -8,3 +8,4 @@
 ![](https://github.com/Anirudh-123/LOADING-AND-UNLOADING-MACHINE/blob/master/Screenshot%20(24).png)
 -- --
 ## BILL OF MATERIALS 
+|S.NO|Part Name|Material with which part is made|Description about part|Quantity required|Fabrication Process|
