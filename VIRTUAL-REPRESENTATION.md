@@ -9,3 +9,14 @@
 -- --
 ## BILL OF MATERIALS 
 |S.NO|Part Name|Material with which part is made|Description about part|Quantity required|Fabrication Process|
+|--|--|--|--|--|--|
+|1.|WHEEL|PLASTIC|40*20|4|CUTTING|
+|2.|DC MOTORS|-|12V,10RPM|4|SOLDERING|
+|3.|BATTERY|-|12V|1|-|
+|4.|ARDUINO BOARD|-|ARDUINO MEGA 2560|1|-|
+|5.|BREAD BOARD|-|-|1|-|
+|6.|BLUETOOTH MODEL|-|-|1|-|
+--
+## FLOWCHART
+
+
