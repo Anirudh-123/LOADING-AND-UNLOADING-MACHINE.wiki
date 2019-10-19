@@ -11,7 +11,7 @@
 |S.NO|Part Name|Material with which part is made|Description about part|Quantity required|Fabrication Process|
 |--|--|--|--|--|--|
 |1.|WHEEL|PLASTIC|40*20|4|CUTTING|
-
+|2.||RUBBER
 ## FLOWCHART
 ![](https://github.com/Anirudh-123/LOADING-AND-UNLOADING-MACHINE/blob/master/Screenshot%20(26).png)
 
