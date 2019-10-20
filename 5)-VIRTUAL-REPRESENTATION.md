@@ -31,3 +31,9 @@
 ![](https://github.com/Anirudh-123/LOADING-AND-UNLOADING-MACHINE/blob/master/ASSEMBLY.PNG?raw=true)
 ---
 ![](https://github.com/Anirudh-123/LOADING-AND-UNLOADING-MACHINE/blob/master/anand3.PNG?raw=true)
+
+***
+# BILL OF MATERIALS
+|SL NO|Part Name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed|
+|--|--|--|--|--|--|
+ 
