@@ -24,3 +24,9 @@
 ***
 # CIRCUIT
 ![](https://github.com/Anirudh-123/LOADING-AND-UNLOADING-MACHINE/blob/master/Screenshot_2019-10-20-12-23-12-422_com.android.chrome.png?raw=true)
+
+***
+
+# 3D MODEL
+![](https://github.com/Anirudh-123/LOADING-AND-UNLOADING-MACHINE/blob/master/ASSEMBLY.PNG?raw=true)
+---
