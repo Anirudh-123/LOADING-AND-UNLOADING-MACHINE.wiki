@@ -13,7 +13,7 @@
 ### ROLL NUMBER :525
 ---
 ##  3D MODEL
-
+![](https://github.com/Anirudh-123/LOADING-AND-UNLOADING-MACHINE/blob/master/anand1.PNG?raw=true)
 ---
 ![](https://github.com/Anirudh-123/LOADING-AND-UNLOADING-MACHINE/blob/master/anand2.PNG?raw=true)
 ***
@@ -21,4 +21,6 @@
 # FLOW CHART
 ![](https://github.com/Anirudh-123/LOADING-AND-UNLOADING-MACHINE/blob/master/Screenshot%20(28).png)
 
+***
+# CIRCUIT
 
