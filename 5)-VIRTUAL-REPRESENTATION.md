@@ -36,4 +36,12 @@
 # BILL OF MATERIALS
 |SL NO|Part Name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed|
 |--|--|--|--|--|--|
- 
+|1|Main body|-|-|-|-|
+|2|Robotic arm|-|-|-|-|
+|3|Claw |-|-|-|-|
+|4|DC Motor|-|-|-|-|
+|5|Servo|-|-|-|-|
+|6|Stepper|-|-|-|-|
+|7|wheel|-|-|-|-|
+|8|Motor Drivers|-|-|-|-|
+|9|Micro Controller|-|-|-|-|
