@@ -7,6 +7,7 @@
 -- 
 ![](https://github.com/Anirudh-123/LOADING-AND-UNLOADING-MACHINE/blob/master/Screenshot%20(24).png)
 -- --
-
+# FLOW CHART
+![](https://github.com/Anirudh-123/LOADING-AND-UNLOADING-MACHINE/blob/master/Screenshot%20(28).png)
 
 
