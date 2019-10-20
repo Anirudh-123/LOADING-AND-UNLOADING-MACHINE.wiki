@@ -12,11 +12,10 @@
 ### NAME :ANANDGOUDA N NAGALAPUR
 ### ROLL NUMBER :525
 ---
-3D MODEL
-![](https://github.com/Anirudh-123/LOADING-AND-UNLOADING-MACHINE/blob/master/anand1.PNG?raw=true)
+##  3D MODEL
+
 ---
-
-
+![](https://github.com/Anirudh-123/LOADING-AND-UNLOADING-MACHINE/blob/master/anand2.PNG?raw=true)
 ***
 
 # FLOW CHART
