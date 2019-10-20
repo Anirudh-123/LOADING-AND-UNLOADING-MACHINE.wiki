@@ -8,7 +8,7 @@
 ![](https://github.com/Anirudh-123/LOADING-AND-UNLOADING-MACHINE/blob/master/Screenshot%20(24).png)
 
 ***
-### SUB SYSTEM 1 : BODY
+### SUB SYSTEM 2 : BODY
 ### NAME :ANANDGOUDA N NAGALAPUR
 ### ROLL NUMBER :525
 ---
